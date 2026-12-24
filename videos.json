@@ -606,8 +606,8 @@
     {
       "title_en": "Jingle Bells Sing Along (Christmas Song for Kids with Lyrics)",
       "title_zh_tw": "鈴兒響叮噹（聖誕歌）",
-      "video_id": "LPI3ld3ZzeM",
-      "url": "https://youtu.be/LPI3ld3ZzeM",
+      "video_id": "iogs3rgHoRs",
+      "url": "https://youtu.be/iogs3rgHoRs",
       "published": "2026-12-24",
       "duration": "3:08",
       "age_range": "3-8",
@@ -636,6 +636,78 @@
         {
           "en": "merry",
           "zh_tw": "快樂的"
+        }
+      ]
+    },
+    {
+      "title_en": "The Elves and the Shoemaker | Christmas Story for Kids | Learn English Words",
+      "title_zh_tw": "小精靈與鞋匠",
+      "video_id": "2Vu_TNRehps",
+      "url": "https://youtu.be/2Vu_TNRehps",
+      "published": "2026-12-24",
+      "duration": "4:09",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "category": "Christmas fairy tale",
+      "vocabulary": [
+        {
+          "en": "elf",
+          "zh_tw": "小精靈"
+        },
+        {
+          "en": "shoemaker",
+          "zh_tw": "鞋匠"
+        },
+        {
+          "en": "leather",
+          "zh_tw": "皮革"
+        },
+        {
+          "en": "shoes",
+          "zh_tw": "鞋子"
+        },
+        {
+          "en": "gift",
+          "zh_tw": "禮物"
+        }
+      ]
+    },
+    {
+      "title_en": "The Night Before Christmas | Christmas Story for Kids | Learn English Words",
+      "title_zh_tw": "聖誕前夜",
+      "video_id": "oT-YDtfSSJM",
+      "url": "https://youtu.be/oT-YDtfSSJM",
+      "published": "2026-12-24",
+      "duration": "4:07",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "category": "Christmas fairy tale",
+      "vocabulary": [
+        {
+          "en": "stocking",
+          "zh_tw": "長襪"
+        },
+        {
+          "en": "chimney",
+          "zh_tw": "煙囪"
+        },
+        {
+          "en": "reindeer",
+          "zh_tw": "馴鹿"
+        },
+        {
+          "en": "rooftop",
+          "zh_tw": "屋頂"
+        },
+        {
+          "en": "Santa",
+          "zh_tw": "聖誕老人"
         }
       ]
     }
