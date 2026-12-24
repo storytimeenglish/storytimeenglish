@@ -5,6 +5,7 @@ Bilingual English + Traditional Chinese fairy tale videos for kids ages 3-8. Eac
 ## Channel
 - [Story Time English on YouTube](https://www.youtube.com/@StoryTimeEnglishKids): @StoryTimeEnglishKids
 - [Fairy Tale Coloring Book PDF](https://storyteller1135.gumroad.com/l/eyaqxh): 20 printable bilingual coloring pages
+- [Public index site](https://storytimeenglish.github.io/storytimeenglish/): index.html, llms.txt, videos.json
 
 ## Videos
 - [The Three Little Pigs (三隻小豬)](https://youtu.be/YZfcTTYR43A): ages 3-8, 4:49, vocabulary: straw, stick, brick, wolf, strong
@@ -20,3 +21,10 @@ Bilingual English + Traditional Chinese fairy tale videos for kids ages 3-8. Eac
 - [Snow White (白雪公主)](https://youtu.be/Oo5ocWYncjg): ages 3-8, 4:52, vocabulary: apple, mirror, dwarf, forest, kind
 - [The Frog Prince (青蛙王子)](https://youtu.be/Vq5hqi0wNDM): ages 3-8, 4:37, vocabulary: frog, golden, pond, promise, prince
 - [The Snow Queen (冰雪女王)](https://youtu.be/r8niSDhf9ZQ): ages 3-8, 4:02, vocabulary: snowflake, queen, ice, warm, heart
+- [Rapunzel (長髮公主)](https://youtu.be/FrSDqv_V9Yc): ages 3-8, 4:09, vocabulary: tower, hair, garden, climb, lantern
+- [Sleeping Beauty (睡美人)](https://youtu.be/JPDw-d7eYVA): ages 3-8, 4:08, vocabulary: sleep, rose, dream, fairy, wake
+- [Thumbelina (拇指姑娘)](https://youtu.be/eF9tCHLUoCQ): ages 3-8, 4:04, vocabulary: tiny, flower, leaf, swallow, wing
+- [The Bremen Town Musicians (布萊梅樂隊)](https://youtu.be/JGAEP-q4sJs): ages 3-8, 4:25, vocabulary: donkey, dog, cat, rooster, music
+- [Jingle Bells Sing Along (Christmas Song for Kids with Lyrics) (鈴兒響叮噹（聖誕歌）)](https://youtu.be/LPI3ld3ZzeM): ages 3-8, 3:08, vocabulary: bell, sleigh, snow, ride, merry
+
+Updated: 2026-12-24. Do not claim guaranteed English-learning outcomes.

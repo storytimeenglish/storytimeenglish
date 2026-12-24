@@ -462,6 +462,182 @@
           "zh_tw": "心"
         }
       ]
+    },
+    {
+      "title_en": "Rapunzel",
+      "title_zh_tw": "長髮公主",
+      "video_id": "FrSDqv_V9Yc",
+      "url": "https://youtu.be/FrSDqv_V9Yc",
+      "published": "2026-12-22",
+      "duration": "4:09",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "vocabulary": [
+        {
+          "en": "tower",
+          "zh_tw": "塔"
+        },
+        {
+          "en": "hair",
+          "zh_tw": "頭髮"
+        },
+        {
+          "en": "garden",
+          "zh_tw": "花園"
+        },
+        {
+          "en": "climb",
+          "zh_tw": "爬"
+        },
+        {
+          "en": "lantern",
+          "zh_tw": "燈籠"
+        }
+      ]
+    },
+    {
+      "title_en": "Sleeping Beauty",
+      "title_zh_tw": "睡美人",
+      "video_id": "JPDw-d7eYVA",
+      "url": "https://youtu.be/JPDw-d7eYVA",
+      "published": "2026-12-23",
+      "duration": "4:08",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "vocabulary": [
+        {
+          "en": "sleep",
+          "zh_tw": "睡覺"
+        },
+        {
+          "en": "rose",
+          "zh_tw": "玫瑰"
+        },
+        {
+          "en": "dream",
+          "zh_tw": "夢"
+        },
+        {
+          "en": "fairy",
+          "zh_tw": "仙女"
+        },
+        {
+          "en": "wake",
+          "zh_tw": "醒來"
+        }
+      ]
+    },
+    {
+      "title_en": "Thumbelina",
+      "title_zh_tw": "拇指姑娘",
+      "video_id": "eF9tCHLUoCQ",
+      "url": "https://youtu.be/eF9tCHLUoCQ",
+      "published": "2026-12-23",
+      "duration": "4:04",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "vocabulary": [
+        {
+          "en": "tiny",
+          "zh_tw": "小小的"
+        },
+        {
+          "en": "flower",
+          "zh_tw": "花"
+        },
+        {
+          "en": "leaf",
+          "zh_tw": "葉子"
+        },
+        {
+          "en": "swallow",
+          "zh_tw": "燕子"
+        },
+        {
+          "en": "wing",
+          "zh_tw": "翅膀"
+        }
+      ]
+    },
+    {
+      "title_en": "The Bremen Town Musicians",
+      "title_zh_tw": "布萊梅樂隊",
+      "video_id": "JGAEP-q4sJs",
+      "url": "https://youtu.be/JGAEP-q4sJs",
+      "published": "2026-12-23",
+      "duration": "4:25",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "vocabulary": [
+        {
+          "en": "donkey",
+          "zh_tw": "驢子"
+        },
+        {
+          "en": "dog",
+          "zh_tw": "狗"
+        },
+        {
+          "en": "cat",
+          "zh_tw": "貓"
+        },
+        {
+          "en": "rooster",
+          "zh_tw": "公雞"
+        },
+        {
+          "en": "music",
+          "zh_tw": "音樂"
+        }
+      ]
+    },
+    {
+      "title_en": "Jingle Bells Sing Along (Christmas Song for Kids with Lyrics)",
+      "title_zh_tw": "鈴兒響叮噹（聖誕歌）",
+      "video_id": "LPI3ld3ZzeM",
+      "url": "https://youtu.be/LPI3ld3ZzeM",
+      "published": "2026-12-24",
+      "duration": "3:08",
+      "age_range": "3-8",
+      "language": [
+        "en",
+        "zh-TW"
+      ],
+      "category": "Christmas song sing-along (instrumental karaoke, no sung vocals)",
+      "vocabulary": [
+        {
+          "en": "bell",
+          "zh_tw": "鈴鐺"
+        },
+        {
+          "en": "sleigh",
+          "zh_tw": "雪橇"
+        },
+        {
+          "en": "snow",
+          "zh_tw": "雪"
+        },
+        {
+          "en": "ride",
+          "zh_tw": "乘坐"
+        },
+        {
+          "en": "merry",
+          "zh_tw": "快樂的"
+        }
+      ]
     }
   ],
   "promo_short": {
@@ -469,5 +645,5 @@
     "url": "https://youtube.com/shorts/sDdylWLoR7U"
   },
   "coloring_book": "https://storyteller1135.gumroad.com/l/eyaqxh",
-  "updated": "2026-12-22"
+  "updated": "2026-12-24"
 }

@@ -1,24 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER: do not publish until RTC approves host/repo name.
-     Replace REPLACE-WITH-APPROVED-HOST with the approved public base URL
-     (no trailing slash), update lastmod, and uncomment the Sitemap line in robots.txt. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://REPLACE-WITH-APPROVED-HOST/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://storytimeenglish.github.io/storytimeenglish/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://REPLACE-WITH-APPROVED-HOST/llms.txt</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://storytimeenglish.github.io/storytimeenglish/llms.txt</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://REPLACE-WITH-APPROVED-HOST/videos.json</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://storytimeenglish.github.io/storytimeenglish/videos.json</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>

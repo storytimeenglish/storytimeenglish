@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO(RTC): replace placeholder host below with the approved public site URL, then uncomment.
-# Sitemap: https://REPLACE-WITH-APPROVED-HOST/sitemap.xml
+Sitemap: https://storytimeenglish.github.io/storytimeenglish/sitemap.xml
