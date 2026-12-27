@@ -1,721 +1,1177 @@
 {
-  "channel": {
-    "name": "Story Time English",
-    "handle": "@StoryTimeEnglishKids",
-    "url": "https://www.youtube.com/@StoryTimeEnglishKids",
-    "channel_id": "UCgqz38Lf42gNGCeQXMk69OA",
-    "description_zh_tw": "中英對照童話故事，陪3–8歲孩子學英文單字；每支5個單字，附音標與繁體中文。",
-    "description_en": "Bilingual fairy tales for kids ages 3-8. Learn English and Traditional Chinese with stories; 5 vocabulary words per video."
-  },
-  "videos": [
+ "channel": {
+  "name": "Story Time English",
+  "handle": "@StoryTimeEnglishKids",
+  "url": "https://www.youtube.com/@StoryTimeEnglishKids",
+  "channel_id": "UCgqz38Lf42gNGCeQXMk69OA",
+  "description_zh_tw": "中英對照童話故事，陪3–8歲孩子學英文單字；每支5個單字，附音標與繁體中文。",
+  "description_en": "Bilingual fairy tales for kids ages 3-8. Learn English and Traditional Chinese with stories; 5 vocabulary words per video."
+ },
+ "videos": [
+  {
+   "title_en": "The Three Little Pigs",
+   "title_zh_tw": "三隻小豬",
+   "video_id": "YZfcTTYR43A",
+   "url": "https://youtu.be/YZfcTTYR43A",
+   "published": "2026-12-20",
+   "duration": "4:49",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
     {
-      "title_en": "The Three Little Pigs",
-      "title_zh_tw": "三隻小豬",
-      "video_id": "YZfcTTYR43A",
-      "url": "https://youtu.be/YZfcTTYR43A",
-      "published": "2026-12-20",
-      "duration": "4:49",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "straw",
-          "zh_tw": "稻草"
-        },
-        {
-          "en": "stick",
-          "zh_tw": "樹枝"
-        },
-        {
-          "en": "brick",
-          "zh_tw": "磚塊"
-        },
-        {
-          "en": "wolf",
-          "zh_tw": "狼"
-        },
-        {
-          "en": "strong",
-          "zh_tw": "堅固的"
-        }
-      ]
+     "en": "straw",
+     "zh_tw": "稻草"
     },
     {
-      "title_en": "The Tortoise and the Hare",
-      "title_zh_tw": "龜兔賽跑",
-      "video_id": "NscgQcPdsYg",
-      "url": "https://youtu.be/NscgQcPdsYg",
-      "published": "2026-12-20",
-      "duration": "4:40",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "tortoise",
-          "zh_tw": "烏龜"
-        },
-        {
-          "en": "hare",
-          "zh_tw": "兔子"
-        },
-        {
-          "en": "fast",
-          "zh_tw": "快的"
-        },
-        {
-          "en": "slow",
-          "zh_tw": "慢的"
-        },
-        {
-          "en": "race",
-          "zh_tw": "比賽"
-        }
-      ]
+     "en": "stick",
+     "zh_tw": "樹枝"
     },
     {
-      "title_en": "Little Red Riding Hood",
-      "title_zh_tw": "小紅帽",
-      "video_id": "fRLaMsStgOY",
-      "url": "https://youtu.be/fRLaMsStgOY",
-      "published": "2026-12-20",
-      "duration": "4:12",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "basket",
-          "zh_tw": "籃子"
-        },
-        {
-          "en": "forest",
-          "zh_tw": "森林"
-        },
-        {
-          "en": "wolf",
-          "zh_tw": "野狼"
-        },
-        {
-          "en": "grandmother",
-          "zh_tw": "奶奶"
-        },
-        {
-          "en": "path",
-          "zh_tw": "小路"
-        }
-      ]
+     "en": "brick",
+     "zh_tw": "磚塊"
     },
     {
-      "title_en": "The Ugly Duckling",
-      "title_zh_tw": "醜小鴨",
-      "video_id": "Fa15xm_ylOE",
-      "url": "https://youtu.be/Fa15xm_ylOE",
-      "published": "2026-12-20",
-      "duration": "4:26",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "duckling",
-          "zh_tw": "小鴨"
-        },
-        {
-          "en": "egg",
-          "zh_tw": "蛋"
-        },
-        {
-          "en": "swim",
-          "zh_tw": "游泳"
-        },
-        {
-          "en": "winter",
-          "zh_tw": "冬天"
-        },
-        {
-          "en": "swan",
-          "zh_tw": "天鵝"
-        }
-      ]
+     "en": "wolf",
+     "zh_tw": "狼"
     },
     {
-      "title_en": "Goldilocks and the Three Bears",
-      "title_zh_tw": "金髮女孩與三隻熊",
-      "video_id": "-0efnCivYUQ",
-      "url": "https://youtu.be/-0efnCivYUQ",
-      "published": "2026-12-20",
-      "duration": "4:29",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "bear",
-          "zh_tw": "熊"
-        },
-        {
-          "en": "porridge",
-          "zh_tw": "粥"
-        },
-        {
-          "en": "chair",
-          "zh_tw": "椅子"
-        },
-        {
-          "en": "bed",
-          "zh_tw": "床"
-        },
-        {
-          "en": "house",
-          "zh_tw": "房子"
-        }
-      ]
-    },
-    {
-      "title_en": "The Gingerbread Man",
-      "title_zh_tw": "薑餅人",
-      "video_id": "QqHnJ8SosoE",
-      "url": "https://youtu.be/QqHnJ8SosoE",
-      "published": "2026-12-20",
-      "duration": "4:30",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "gingerbread",
-          "zh_tw": "薑餅"
-        },
-        {
-          "en": "run",
-          "zh_tw": "跑"
-        },
-        {
-          "en": "fast",
-          "zh_tw": "快的"
-        },
-        {
-          "en": "river",
-          "zh_tw": "河流"
-        },
-        {
-          "en": "fox",
-          "zh_tw": "狐狸"
-        }
-      ]
-    },
-    {
-      "title_en": "Jack and the Beanstalk",
-      "title_zh_tw": "傑克與魔豆",
-      "video_id": "3grW-DF0QFo",
-      "url": "https://youtu.be/3grW-DF0QFo",
-      "published": "2026-12-20",
-      "duration": "4:55",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "bean",
-          "zh_tw": "豆子"
-        },
-        {
-          "en": "climb",
-          "zh_tw": "爬"
-        },
-        {
-          "en": "giant",
-          "zh_tw": "巨人"
-        },
-        {
-          "en": "castle",
-          "zh_tw": "城堡"
-        },
-        {
-          "en": "golden",
-          "zh_tw": "金色的"
-        }
-      ]
-    },
-    {
-      "title_en": "Cinderella",
-      "title_zh_tw": "灰姑娘",
-      "video_id": "WKYykNi5RiA",
-      "url": "https://youtu.be/WKYykNi5RiA",
-      "published": "2026-12-20",
-      "duration": "4:52",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "pumpkin",
-          "zh_tw": "南瓜"
-        },
-        {
-          "en": "fairy",
-          "zh_tw": "仙女"
-        },
-        {
-          "en": "ball",
-          "zh_tw": "舞會"
-        },
-        {
-          "en": "midnight",
-          "zh_tw": "午夜"
-        },
-        {
-          "en": "slipper",
-          "zh_tw": "玻璃鞋"
-        }
-      ]
-    },
-    {
-      "title_en": "The Princess and the Pea",
-      "title_zh_tw": "豌豆公主",
-      "video_id": "KXA5RRtIAqA",
-      "url": "https://youtu.be/KXA5RRtIAqA",
-      "published": "2026-12-21",
-      "duration": "4:45",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "princess",
-          "zh_tw": "公主"
-        },
-        {
-          "en": "pea",
-          "zh_tw": "豌豆"
-        },
-        {
-          "en": "rain",
-          "zh_tw": "雨"
-        },
-        {
-          "en": "mattress",
-          "zh_tw": "床墊"
-        },
-        {
-          "en": "soft",
-          "zh_tw": "柔軟的"
-        }
-      ]
-    },
-    {
-      "title_en": "Puss in Boots",
-      "title_zh_tw": "穿靴子的貓",
-      "video_id": "p8bmmqeknfY",
-      "url": "https://youtu.be/p8bmmqeknfY",
-      "published": "2026-12-21",
-      "duration": "4:49",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "boots",
-          "zh_tw": "靴子"
-        },
-        {
-          "en": "cat",
-          "zh_tw": "貓"
-        },
-        {
-          "en": "clever",
-          "zh_tw": "聰明的"
-        },
-        {
-          "en": "king",
-          "zh_tw": "國王"
-        },
-        {
-          "en": "castle",
-          "zh_tw": "城堡"
-        }
-      ]
-    },
-    {
-      "title_en": "Snow White",
-      "title_zh_tw": "白雪公主",
-      "video_id": "Oo5ocWYncjg",
-      "url": "https://youtu.be/Oo5ocWYncjg",
-      "published": "2026-12-21",
-      "duration": "4:52",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "apple",
-          "zh_tw": "蘋果"
-        },
-        {
-          "en": "mirror",
-          "zh_tw": "鏡子"
-        },
-        {
-          "en": "dwarf",
-          "zh_tw": "小矮人"
-        },
-        {
-          "en": "forest",
-          "zh_tw": "森林"
-        },
-        {
-          "en": "kind",
-          "zh_tw": "善良的"
-        }
-      ]
-    },
-    {
-      "title_en": "The Frog Prince",
-      "title_zh_tw": "青蛙王子",
-      "video_id": "Vq5hqi0wNDM",
-      "url": "https://youtu.be/Vq5hqi0wNDM",
-      "published": "2026-12-22",
-      "duration": "4:37",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "frog",
-          "zh_tw": "青蛙"
-        },
-        {
-          "en": "golden",
-          "zh_tw": "金色的"
-        },
-        {
-          "en": "pond",
-          "zh_tw": "池塘"
-        },
-        {
-          "en": "promise",
-          "zh_tw": "承諾"
-        },
-        {
-          "en": "prince",
-          "zh_tw": "王子"
-        }
-      ]
-    },
-    {
-      "title_en": "The Snow Queen",
-      "title_zh_tw": "冰雪女王",
-      "video_id": "r8niSDhf9ZQ",
-      "url": "https://youtu.be/r8niSDhf9ZQ",
-      "published": "2026-12-22",
-      "duration": "4:02",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "snowflake",
-          "zh_tw": "雪花"
-        },
-        {
-          "en": "queen",
-          "zh_tw": "女王"
-        },
-        {
-          "en": "ice",
-          "zh_tw": "冰"
-        },
-        {
-          "en": "warm",
-          "zh_tw": "溫暖的"
-        },
-        {
-          "en": "heart",
-          "zh_tw": "心"
-        }
-      ]
-    },
-    {
-      "title_en": "Rapunzel",
-      "title_zh_tw": "長髮公主",
-      "video_id": "FrSDqv_V9Yc",
-      "url": "https://youtu.be/FrSDqv_V9Yc",
-      "published": "2026-12-22",
-      "duration": "4:09",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "tower",
-          "zh_tw": "塔"
-        },
-        {
-          "en": "hair",
-          "zh_tw": "頭髮"
-        },
-        {
-          "en": "garden",
-          "zh_tw": "花園"
-        },
-        {
-          "en": "climb",
-          "zh_tw": "爬"
-        },
-        {
-          "en": "lantern",
-          "zh_tw": "燈籠"
-        }
-      ]
-    },
-    {
-      "title_en": "Sleeping Beauty",
-      "title_zh_tw": "睡美人",
-      "video_id": "JPDw-d7eYVA",
-      "url": "https://youtu.be/JPDw-d7eYVA",
-      "published": "2026-12-23",
-      "duration": "4:08",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "sleep",
-          "zh_tw": "睡覺"
-        },
-        {
-          "en": "rose",
-          "zh_tw": "玫瑰"
-        },
-        {
-          "en": "dream",
-          "zh_tw": "夢"
-        },
-        {
-          "en": "fairy",
-          "zh_tw": "仙女"
-        },
-        {
-          "en": "wake",
-          "zh_tw": "醒來"
-        }
-      ]
-    },
-    {
-      "title_en": "Thumbelina",
-      "title_zh_tw": "拇指姑娘",
-      "video_id": "eF9tCHLUoCQ",
-      "url": "https://youtu.be/eF9tCHLUoCQ",
-      "published": "2026-12-23",
-      "duration": "4:04",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "tiny",
-          "zh_tw": "小小的"
-        },
-        {
-          "en": "flower",
-          "zh_tw": "花"
-        },
-        {
-          "en": "leaf",
-          "zh_tw": "葉子"
-        },
-        {
-          "en": "swallow",
-          "zh_tw": "燕子"
-        },
-        {
-          "en": "wing",
-          "zh_tw": "翅膀"
-        }
-      ]
-    },
-    {
-      "title_en": "The Bremen Town Musicians",
-      "title_zh_tw": "布萊梅樂隊",
-      "video_id": "JGAEP-q4sJs",
-      "url": "https://youtu.be/JGAEP-q4sJs",
-      "published": "2026-12-23",
-      "duration": "4:25",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "vocabulary": [
-        {
-          "en": "donkey",
-          "zh_tw": "驢子"
-        },
-        {
-          "en": "dog",
-          "zh_tw": "狗"
-        },
-        {
-          "en": "cat",
-          "zh_tw": "貓"
-        },
-        {
-          "en": "rooster",
-          "zh_tw": "公雞"
-        },
-        {
-          "en": "music",
-          "zh_tw": "音樂"
-        }
-      ]
-    },
-    {
-      "title_en": "Jingle Bells Sing Along (Christmas Song for Kids with Lyrics)",
-      "title_zh_tw": "鈴兒響叮噹（聖誕歌）",
-      "video_id": "iogs3rgHoRs",
-      "url": "https://youtu.be/iogs3rgHoRs",
-      "published": "2026-12-24",
-      "duration": "3:08",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "category": "Christmas song sing-along (instrumental karaoke, no sung vocals)",
-      "vocabulary": [
-        {
-          "en": "bell",
-          "zh_tw": "鈴鐺"
-        },
-        {
-          "en": "sleigh",
-          "zh_tw": "雪橇"
-        },
-        {
-          "en": "snow",
-          "zh_tw": "雪"
-        },
-        {
-          "en": "ride",
-          "zh_tw": "乘坐"
-        },
-        {
-          "en": "merry",
-          "zh_tw": "快樂的"
-        }
-      ]
-    },
-    {
-      "title_en": "The Elves and the Shoemaker | Christmas Story for Kids | Learn English Words",
-      "title_zh_tw": "小精靈與鞋匠",
-      "video_id": "2Vu_TNRehps",
-      "url": "https://youtu.be/2Vu_TNRehps",
-      "published": "2026-12-24",
-      "duration": "4:09",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "category": "Christmas fairy tale",
-      "vocabulary": [
-        {
-          "en": "elf",
-          "zh_tw": "小精靈"
-        },
-        {
-          "en": "shoemaker",
-          "zh_tw": "鞋匠"
-        },
-        {
-          "en": "leather",
-          "zh_tw": "皮革"
-        },
-        {
-          "en": "shoes",
-          "zh_tw": "鞋子"
-        },
-        {
-          "en": "gift",
-          "zh_tw": "禮物"
-        }
-      ]
-    },
-    {
-      "title_en": "The Night Before Christmas | Christmas Story for Kids | Learn English Words",
-      "title_zh_tw": "聖誕前夜",
-      "video_id": "oT-YDtfSSJM",
-      "url": "https://youtu.be/oT-YDtfSSJM",
-      "published": "2026-12-24",
-      "duration": "4:07",
-      "age_range": "3-8",
-      "language": [
-        "en",
-        "zh-TW"
-      ],
-      "category": "Christmas fairy tale",
-      "vocabulary": [
-        {
-          "en": "stocking",
-          "zh_tw": "長襪"
-        },
-        {
-          "en": "chimney",
-          "zh_tw": "煙囪"
-        },
-        {
-          "en": "reindeer",
-          "zh_tw": "馴鹿"
-        },
-        {
-          "en": "rooftop",
-          "zh_tw": "屋頂"
-        },
-        {
-          "en": "Santa",
-          "zh_tw": "聖誕老人"
-        }
-      ]
+     "en": "strong",
+     "zh_tw": "堅固的"
     }
-  ],
-  "promo_short": {
-    "title": "Fairy Tale Coloring Book for Kids | 中英對照童話塗色書 20頁 PDF",
-    "url": "https://youtube.com/shorts/sDdylWLoR7U"
+   ]
   },
-  "coloring_book": "https://storyteller1135.gumroad.com/l/eyaqxh",
-  "updated": "2026-12-24"
+  {
+   "title_en": "The Tortoise and the Hare",
+   "title_zh_tw": "龜兔賽跑",
+   "video_id": "NscgQcPdsYg",
+   "url": "https://youtu.be/NscgQcPdsYg",
+   "published": "2026-12-20",
+   "duration": "4:40",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "tortoise",
+     "zh_tw": "烏龜"
+    },
+    {
+     "en": "hare",
+     "zh_tw": "兔子"
+    },
+    {
+     "en": "fast",
+     "zh_tw": "快的"
+    },
+    {
+     "en": "slow",
+     "zh_tw": "慢的"
+    },
+    {
+     "en": "race",
+     "zh_tw": "比賽"
+    }
+   ]
+  },
+  {
+   "title_en": "Little Red Riding Hood",
+   "title_zh_tw": "小紅帽",
+   "video_id": "fRLaMsStgOY",
+   "url": "https://youtu.be/fRLaMsStgOY",
+   "published": "2026-12-20",
+   "duration": "4:12",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "basket",
+     "zh_tw": "籃子"
+    },
+    {
+     "en": "forest",
+     "zh_tw": "森林"
+    },
+    {
+     "en": "wolf",
+     "zh_tw": "野狼"
+    },
+    {
+     "en": "grandmother",
+     "zh_tw": "奶奶"
+    },
+    {
+     "en": "path",
+     "zh_tw": "小路"
+    }
+   ]
+  },
+  {
+   "title_en": "The Ugly Duckling",
+   "title_zh_tw": "醜小鴨",
+   "video_id": "Fa15xm_ylOE",
+   "url": "https://youtu.be/Fa15xm_ylOE",
+   "published": "2026-12-20",
+   "duration": "4:26",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "duckling",
+     "zh_tw": "小鴨"
+    },
+    {
+     "en": "egg",
+     "zh_tw": "蛋"
+    },
+    {
+     "en": "swim",
+     "zh_tw": "游泳"
+    },
+    {
+     "en": "winter",
+     "zh_tw": "冬天"
+    },
+    {
+     "en": "swan",
+     "zh_tw": "天鵝"
+    }
+   ]
+  },
+  {
+   "title_en": "Goldilocks and the Three Bears",
+   "title_zh_tw": "金髮女孩與三隻熊",
+   "video_id": "-0efnCivYUQ",
+   "url": "https://youtu.be/-0efnCivYUQ",
+   "published": "2026-12-20",
+   "duration": "4:29",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "bear",
+     "zh_tw": "熊"
+    },
+    {
+     "en": "porridge",
+     "zh_tw": "粥"
+    },
+    {
+     "en": "chair",
+     "zh_tw": "椅子"
+    },
+    {
+     "en": "bed",
+     "zh_tw": "床"
+    },
+    {
+     "en": "house",
+     "zh_tw": "房子"
+    }
+   ]
+  },
+  {
+   "title_en": "The Gingerbread Man",
+   "title_zh_tw": "薑餅人",
+   "video_id": "QqHnJ8SosoE",
+   "url": "https://youtu.be/QqHnJ8SosoE",
+   "published": "2026-12-20",
+   "duration": "4:30",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "gingerbread",
+     "zh_tw": "薑餅"
+    },
+    {
+     "en": "run",
+     "zh_tw": "跑"
+    },
+    {
+     "en": "fast",
+     "zh_tw": "快的"
+    },
+    {
+     "en": "river",
+     "zh_tw": "河流"
+    },
+    {
+     "en": "fox",
+     "zh_tw": "狐狸"
+    }
+   ]
+  },
+  {
+   "title_en": "Jack and the Beanstalk",
+   "title_zh_tw": "傑克與魔豆",
+   "video_id": "3grW-DF0QFo",
+   "url": "https://youtu.be/3grW-DF0QFo",
+   "published": "2026-12-20",
+   "duration": "4:55",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "bean",
+     "zh_tw": "豆子"
+    },
+    {
+     "en": "climb",
+     "zh_tw": "爬"
+    },
+    {
+     "en": "giant",
+     "zh_tw": "巨人"
+    },
+    {
+     "en": "castle",
+     "zh_tw": "城堡"
+    },
+    {
+     "en": "golden",
+     "zh_tw": "金色的"
+    }
+   ]
+  },
+  {
+   "title_en": "Cinderella",
+   "title_zh_tw": "灰姑娘",
+   "video_id": "WKYykNi5RiA",
+   "url": "https://youtu.be/WKYykNi5RiA",
+   "published": "2026-12-20",
+   "duration": "4:52",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "pumpkin",
+     "zh_tw": "南瓜"
+    },
+    {
+     "en": "fairy",
+     "zh_tw": "仙女"
+    },
+    {
+     "en": "ball",
+     "zh_tw": "舞會"
+    },
+    {
+     "en": "midnight",
+     "zh_tw": "午夜"
+    },
+    {
+     "en": "slipper",
+     "zh_tw": "玻璃鞋"
+    }
+   ]
+  },
+  {
+   "title_en": "The Princess and the Pea",
+   "title_zh_tw": "豌豆公主",
+   "video_id": "KXA5RRtIAqA",
+   "url": "https://youtu.be/KXA5RRtIAqA",
+   "published": "2026-12-21",
+   "duration": "4:45",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "princess",
+     "zh_tw": "公主"
+    },
+    {
+     "en": "pea",
+     "zh_tw": "豌豆"
+    },
+    {
+     "en": "rain",
+     "zh_tw": "雨"
+    },
+    {
+     "en": "mattress",
+     "zh_tw": "床墊"
+    },
+    {
+     "en": "soft",
+     "zh_tw": "柔軟的"
+    }
+   ]
+  },
+  {
+   "title_en": "Puss in Boots",
+   "title_zh_tw": "穿靴子的貓",
+   "video_id": "p8bmmqeknfY",
+   "url": "https://youtu.be/p8bmmqeknfY",
+   "published": "2026-12-21",
+   "duration": "4:49",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "boots",
+     "zh_tw": "靴子"
+    },
+    {
+     "en": "cat",
+     "zh_tw": "貓"
+    },
+    {
+     "en": "clever",
+     "zh_tw": "聰明的"
+    },
+    {
+     "en": "king",
+     "zh_tw": "國王"
+    },
+    {
+     "en": "castle",
+     "zh_tw": "城堡"
+    }
+   ]
+  },
+  {
+   "title_en": "Snow White",
+   "title_zh_tw": "白雪公主",
+   "video_id": "Oo5ocWYncjg",
+   "url": "https://youtu.be/Oo5ocWYncjg",
+   "published": "2026-12-21",
+   "duration": "4:52",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "apple",
+     "zh_tw": "蘋果"
+    },
+    {
+     "en": "mirror",
+     "zh_tw": "鏡子"
+    },
+    {
+     "en": "dwarf",
+     "zh_tw": "小矮人"
+    },
+    {
+     "en": "forest",
+     "zh_tw": "森林"
+    },
+    {
+     "en": "kind",
+     "zh_tw": "善良的"
+    }
+   ]
+  },
+  {
+   "title_en": "The Frog Prince",
+   "title_zh_tw": "青蛙王子",
+   "video_id": "Vq5hqi0wNDM",
+   "url": "https://youtu.be/Vq5hqi0wNDM",
+   "published": "2026-12-22",
+   "duration": "4:37",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "frog",
+     "zh_tw": "青蛙"
+    },
+    {
+     "en": "golden",
+     "zh_tw": "金色的"
+    },
+    {
+     "en": "pond",
+     "zh_tw": "池塘"
+    },
+    {
+     "en": "promise",
+     "zh_tw": "承諾"
+    },
+    {
+     "en": "prince",
+     "zh_tw": "王子"
+    }
+   ]
+  },
+  {
+   "title_en": "The Snow Queen",
+   "title_zh_tw": "冰雪女王",
+   "video_id": "r8niSDhf9ZQ",
+   "url": "https://youtu.be/r8niSDhf9ZQ",
+   "published": "2026-12-22",
+   "duration": "4:02",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "snowflake",
+     "zh_tw": "雪花"
+    },
+    {
+     "en": "queen",
+     "zh_tw": "女王"
+    },
+    {
+     "en": "ice",
+     "zh_tw": "冰"
+    },
+    {
+     "en": "warm",
+     "zh_tw": "溫暖的"
+    },
+    {
+     "en": "heart",
+     "zh_tw": "心"
+    }
+   ]
+  },
+  {
+   "title_en": "Rapunzel",
+   "title_zh_tw": "長髮公主",
+   "video_id": "FrSDqv_V9Yc",
+   "url": "https://youtu.be/FrSDqv_V9Yc",
+   "published": "2026-12-22",
+   "duration": "4:09",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "tower",
+     "zh_tw": "塔"
+    },
+    {
+     "en": "hair",
+     "zh_tw": "頭髮"
+    },
+    {
+     "en": "garden",
+     "zh_tw": "花園"
+    },
+    {
+     "en": "climb",
+     "zh_tw": "爬"
+    },
+    {
+     "en": "lantern",
+     "zh_tw": "燈籠"
+    }
+   ]
+  },
+  {
+   "title_en": "Sleeping Beauty",
+   "title_zh_tw": "睡美人",
+   "video_id": "JPDw-d7eYVA",
+   "url": "https://youtu.be/JPDw-d7eYVA",
+   "published": "2026-12-23",
+   "duration": "4:08",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "sleep",
+     "zh_tw": "睡覺"
+    },
+    {
+     "en": "rose",
+     "zh_tw": "玫瑰"
+    },
+    {
+     "en": "dream",
+     "zh_tw": "夢"
+    },
+    {
+     "en": "fairy",
+     "zh_tw": "仙女"
+    },
+    {
+     "en": "wake",
+     "zh_tw": "醒來"
+    }
+   ]
+  },
+  {
+   "title_en": "Thumbelina",
+   "title_zh_tw": "拇指姑娘",
+   "video_id": "eF9tCHLUoCQ",
+   "url": "https://youtu.be/eF9tCHLUoCQ",
+   "published": "2026-12-23",
+   "duration": "4:04",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "tiny",
+     "zh_tw": "小小的"
+    },
+    {
+     "en": "flower",
+     "zh_tw": "花"
+    },
+    {
+     "en": "leaf",
+     "zh_tw": "葉子"
+    },
+    {
+     "en": "swallow",
+     "zh_tw": "燕子"
+    },
+    {
+     "en": "wing",
+     "zh_tw": "翅膀"
+    }
+   ]
+  },
+  {
+   "title_en": "The Bremen Town Musicians",
+   "title_zh_tw": "布萊梅樂隊",
+   "video_id": "JGAEP-q4sJs",
+   "url": "https://youtu.be/JGAEP-q4sJs",
+   "published": "2026-12-23",
+   "duration": "4:25",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "donkey",
+     "zh_tw": "驢子"
+    },
+    {
+     "en": "dog",
+     "zh_tw": "狗"
+    },
+    {
+     "en": "cat",
+     "zh_tw": "貓"
+    },
+    {
+     "en": "rooster",
+     "zh_tw": "公雞"
+    },
+    {
+     "en": "music",
+     "zh_tw": "音樂"
+    }
+   ]
+  },
+  {
+   "title_en": "Jingle Bells Sing Along (Christmas Song for Kids with Lyrics)",
+   "title_zh_tw": "鈴兒響叮噹（聖誕歌）",
+   "video_id": "iogs3rgHoRs",
+   "url": "https://youtu.be/iogs3rgHoRs",
+   "published": "2026-12-24",
+   "duration": "3:08",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "category": "Christmas song sing-along (instrumental karaoke, no sung vocals)",
+   "vocabulary": [
+    {
+     "en": "bell",
+     "zh_tw": "鈴鐺"
+    },
+    {
+     "en": "sleigh",
+     "zh_tw": "雪橇"
+    },
+    {
+     "en": "snow",
+     "zh_tw": "雪"
+    },
+    {
+     "en": "ride",
+     "zh_tw": "乘坐"
+    },
+    {
+     "en": "merry",
+     "zh_tw": "快樂的"
+    }
+   ]
+  },
+  {
+   "title_en": "The Elves and the Shoemaker | Christmas Story for Kids | Learn English Words",
+   "title_zh_tw": "小精靈與鞋匠",
+   "video_id": "2Vu_TNRehps",
+   "url": "https://youtu.be/2Vu_TNRehps",
+   "published": "2026-12-24",
+   "duration": "4:09",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "category": "Christmas fairy tale",
+   "vocabulary": [
+    {
+     "en": "elf",
+     "zh_tw": "小精靈"
+    },
+    {
+     "en": "shoemaker",
+     "zh_tw": "鞋匠"
+    },
+    {
+     "en": "leather",
+     "zh_tw": "皮革"
+    },
+    {
+     "en": "shoes",
+     "zh_tw": "鞋子"
+    },
+    {
+     "en": "gift",
+     "zh_tw": "禮物"
+    }
+   ]
+  },
+  {
+   "title_en": "The Night Before Christmas | Christmas Story for Kids | Learn English Words",
+   "title_zh_tw": "聖誕前夜",
+   "video_id": "oT-YDtfSSJM",
+   "url": "https://youtu.be/oT-YDtfSSJM",
+   "published": "2026-12-24",
+   "duration": "4:07",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "category": "Christmas fairy tale",
+   "vocabulary": [
+    {
+     "en": "stocking",
+     "zh_tw": "長襪"
+    },
+    {
+     "en": "chimney",
+     "zh_tw": "煙囪"
+    },
+    {
+     "en": "reindeer",
+     "zh_tw": "馴鹿"
+    },
+    {
+     "en": "rooftop",
+     "zh_tw": "屋頂"
+    },
+    {
+     "en": "Santa",
+     "zh_tw": "聖誕老人"
+    }
+   ]
+  },
+  {
+   "title_en": "A Christmas Carol",
+   "title_zh_tw": "聖誕頌歌",
+   "video_id": "eojHS5Y6TGo",
+   "url": "https://youtu.be/eojHS5Y6TGo",
+   "published": "2026-12-24",
+   "duration": "4:54",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "grumpy",
+     "zh_tw": "脾氣壞的"
+    },
+    {
+     "en": "ghost",
+     "zh_tw": "幽靈"
+    },
+    {
+     "en": "past",
+     "zh_tw": "過去"
+    },
+    {
+     "en": "future",
+     "zh_tw": "未來"
+    },
+    {
+     "en": "generous",
+     "zh_tw": "慷慨的"
+    }
+   ]
+  },
+  {
+   "title_en": "The Nutcracker",
+   "title_zh_tw": "胡桃鉗",
+   "video_id": "4zpE9szpB4Q",
+   "url": "https://youtu.be/4zpE9szpB4Q",
+   "published": "2026-12-25",
+   "duration": "4:37",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "nutcracker",
+     "zh_tw": "胡桃鉗"
+    },
+    {
+     "en": "soldier",
+     "zh_tw": "士兵"
+    },
+    {
+     "en": "mouse",
+     "zh_tw": "老鼠"
+    },
+    {
+     "en": "dance",
+     "zh_tw": "跳舞"
+    },
+    {
+     "en": "candy",
+     "zh_tw": "糖果"
+    }
+   ]
+  },
+  {
+   "title_en": "The Twelve Days of Christmas",
+   "title_zh_tw": "聖誕十二天",
+   "video_id": "O2gikt8sz2E",
+   "url": "https://youtu.be/O2gikt8sz2E",
+   "published": "2026-12-25",
+   "duration": "4:38",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "dove",
+     "zh_tw": "鴿子"
+    },
+    {
+     "en": "hen",
+     "zh_tw": "母雞"
+    },
+    {
+     "en": "ring",
+     "zh_tw": "戒指"
+    },
+    {
+     "en": "drum",
+     "zh_tw": "鼓"
+    },
+    {
+     "en": "gift",
+     "zh_tw": "禮物"
+    }
+   ]
+  },
+  {
+   "title_en": "Why We Celebrate Christmas: The First Christmas Story",
+   "title_zh_tw": "慶祝聖誕節由來",
+   "video_id": "fe_IQzvEho0",
+   "url": "https://youtu.be/fe_IQzvEho0",
+   "published": "2026-12-25",
+   "duration": "4:31",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "star",
+     "zh_tw": "星星"
+    },
+    {
+     "en": "gift",
+     "zh_tw": "禮物"
+    },
+    {
+     "en": "tree",
+     "zh_tw": "樹"
+    },
+    {
+     "en": "love",
+     "zh_tw": "愛"
+    },
+    {
+     "en": "share",
+     "zh_tw": "分享"
+    }
+   ]
+  },
+  {
+   "title_en": "Hansel and Gretel",
+   "title_zh_tw": "韓賽爾與葛麗特",
+   "video_id": "UZO0_mZUn6E",
+   "url": "https://youtu.be/UZO0_mZUn6E",
+   "published": "2026-12-26",
+   "duration": "4:41",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "pebble",
+     "zh_tw": "小石頭"
+    },
+    {
+     "en": "forest",
+     "zh_tw": "森林"
+    },
+    {
+     "en": "candy",
+     "zh_tw": "糖果"
+    },
+    {
+     "en": "cottage",
+     "zh_tw": "小屋"
+    },
+    {
+     "en": "brave",
+     "zh_tw": "勇敢的"
+    }
+   ]
+  },
+  {
+   "title_en": "The Three Billy Goats Gruff",
+   "title_zh_tw": "三隻山羊",
+   "video_id": "Z06PR-jCqaY",
+   "url": "https://youtu.be/Z06PR-jCqaY",
+   "published": "2026-12-26",
+   "duration": "4:46",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "goat",
+     "zh_tw": "山羊"
+    },
+    {
+     "en": "bridge",
+     "zh_tw": "橋"
+    },
+    {
+     "en": "grass",
+     "zh_tw": "草"
+    },
+    {
+     "en": "troll",
+     "zh_tw": "巨怪"
+    },
+    {
+     "en": "friend",
+     "zh_tw": "朋友"
+    }
+   ]
+  },
+  {
+   "title_en": "The Little Mermaid",
+   "title_zh_tw": "小美人魚",
+   "video_id": "DNnJsWDEO5A",
+   "url": "https://youtu.be/DNnJsWDEO5A",
+   "published": "2026-12-26",
+   "duration": "4:43",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "mermaid",
+     "zh_tw": "美人魚"
+    },
+    {
+     "en": "ocean",
+     "zh_tw": "海洋"
+    },
+    {
+     "en": "tail",
+     "zh_tw": "尾巴"
+    },
+    {
+     "en": "shell",
+     "zh_tw": "貝殼"
+    },
+    {
+     "en": "song",
+     "zh_tw": "歌曲"
+    }
+   ]
+  },
+  {
+   "title_en": "Aladdin and the Magic Lamp",
+   "title_zh_tw": "阿拉丁神燈",
+   "video_id": "iTvC3XOK2qE",
+   "url": "https://youtu.be/iTvC3XOK2qE",
+   "published": "2026-12-27",
+   "duration": "4:40",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "vocabulary": [
+    {
+     "en": "lamp",
+     "zh_tw": "神燈"
+    },
+    {
+     "en": "cave",
+     "zh_tw": "洞穴"
+    },
+    {
+     "en": "genie",
+     "zh_tw": "精靈"
+    },
+    {
+     "en": "wish",
+     "zh_tw": "願望"
+    },
+    {
+     "en": "palace",
+     "zh_tw": "宮殿"
+    }
+   ]
+  },
+  {
+   "title_en": "8 Bedtime Stories for Kids | Fairy Tales Compilation | Learn English with Stories",
+   "title_zh_tw": "8 個睡前故事合集",
+   "video_id": "6Bcxt45EhqQ",
+   "url": "https://youtu.be/6Bcxt45EhqQ",
+   "published": "2026-12-27",
+   "duration": "36:35",
+   "age_range": "3-8",
+   "language": [
+    "en",
+    "zh-TW"
+   ],
+   "category": "compilation",
+   "vocabulary": [
+    {
+     "en": "apple",
+     "zh_tw": "蘋果"
+    },
+    {
+     "en": "mirror",
+     "zh_tw": "鏡子"
+    },
+    {
+     "en": "dwarf",
+     "zh_tw": "小矮人"
+    },
+    {
+     "en": "forest",
+     "zh_tw": "森林"
+    },
+    {
+     "en": "kind",
+     "zh_tw": "善良的"
+    },
+    {
+     "en": "pumpkin",
+     "zh_tw": "南瓜"
+    },
+    {
+     "en": "fairy",
+     "zh_tw": "仙女"
+    },
+    {
+     "en": "ball",
+     "zh_tw": "舞會"
+    },
+    {
+     "en": "midnight",
+     "zh_tw": "午夜"
+    },
+    {
+     "en": "slipper",
+     "zh_tw": "玻璃鞋"
+    },
+    {
+     "en": "straw",
+     "zh_tw": "稻草"
+    },
+    {
+     "en": "stick",
+     "zh_tw": "樹枝"
+    },
+    {
+     "en": "brick",
+     "zh_tw": "磚塊"
+    },
+    {
+     "en": "wolf",
+     "zh_tw": "狼"
+    },
+    {
+     "en": "strong",
+     "zh_tw": "堅固的"
+    },
+    {
+     "en": "basket",
+     "zh_tw": "籃子"
+    },
+    {
+     "en": "forest",
+     "zh_tw": "森林"
+    },
+    {
+     "en": "wolf",
+     "zh_tw": "野狼"
+    },
+    {
+     "en": "grandmother",
+     "zh_tw": "奶奶"
+    },
+    {
+     "en": "path",
+     "zh_tw": "小路"
+    },
+    {
+     "en": "bear",
+     "zh_tw": "熊"
+    },
+    {
+     "en": "porridge",
+     "zh_tw": "粥"
+    },
+    {
+     "en": "chair",
+     "zh_tw": "椅子"
+    },
+    {
+     "en": "bed",
+     "zh_tw": "床"
+    },
+    {
+     "en": "house",
+     "zh_tw": "房子"
+    },
+    {
+     "en": "boots",
+     "zh_tw": "靴子"
+    },
+    {
+     "en": "cat",
+     "zh_tw": "貓"
+    },
+    {
+     "en": "clever",
+     "zh_tw": "聰明的"
+    },
+    {
+     "en": "king",
+     "zh_tw": "國王"
+    },
+    {
+     "en": "castle",
+     "zh_tw": "城堡"
+    },
+    {
+     "en": "princess",
+     "zh_tw": "公主"
+    },
+    {
+     "en": "pea",
+     "zh_tw": "豌豆"
+    },
+    {
+     "en": "rain",
+     "zh_tw": "雨"
+    },
+    {
+     "en": "mattress",
+     "zh_tw": "床墊"
+    },
+    {
+     "en": "soft",
+     "zh_tw": "柔軟的"
+    },
+    {
+     "en": "frog",
+     "zh_tw": "青蛙"
+    },
+    {
+     "en": "golden",
+     "zh_tw": "金色的"
+    },
+    {
+     "en": "pond",
+     "zh_tw": "池塘"
+    },
+    {
+     "en": "promise",
+     "zh_tw": "承諾"
+    },
+    {
+     "en": "prince",
+     "zh_tw": "王子"
+    }
+   ]
+  }
+ ],
+ "promo_short": {
+  "title": "Fairy Tale Coloring Book for Kids | 中英對照童話塗色書 20頁 PDF",
+  "url": "https://youtube.com/shorts/sDdylWLoR7U"
+ },
+ "coloring_book": "https://storyteller1135.gumroad.com/l/eyaqxh",
+ "updated": "2026-12-27"
 }
